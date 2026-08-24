@@ -1,0 +1,1 @@
+Review the current uncommitted changes (git diff and git diff --staged) using the code-review skill's checklist. If nothing is uncommitted, review the diff between the current branch and main instead.
